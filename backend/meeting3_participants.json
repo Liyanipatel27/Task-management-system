@@ -1,0 +1,26 @@
+[
+  {
+    "id": 6,
+    "meetingId": 3,
+    "userId": 1,
+    "status": "Pending",
+    "createdAt": "2026-03-23T11:28:52.000Z",
+    "updatedAt": "2026-03-23T11:28:52.000Z"
+  },
+  {
+    "id": 7,
+    "meetingId": 3,
+    "userId": 2,
+    "status": "Pending",
+    "createdAt": "2026-03-23T11:28:52.000Z",
+    "updatedAt": "2026-03-23T11:28:52.000Z"
+  },
+  {
+    "id": 8,
+    "meetingId": 3,
+    "userId": 3,
+    "status": "Accepted",
+    "createdAt": "2026-03-23T11:43:44.000Z",
+    "updatedAt": "2026-03-23T11:43:44.000Z"
+  }
+]

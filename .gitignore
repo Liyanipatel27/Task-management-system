@@ -1,0 +1,24 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Node modules
+node_modules/
+
+# Mac / Windows system files
+.DS_Store
+Thumbs.db
+
+# React build output
+frontend/dist/
+frontend/build/
+
+# Backend env files
+backend/.env
+.env.local
+
+# Vite cached files
+frontend/.vite

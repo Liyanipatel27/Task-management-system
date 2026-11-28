@@ -1,0 +1,4 @@
+{
+  "m": "Column 'userId' cannot be NOT NULL: needed in a foreign key constraint 'activity_logs_ibfk_1' SET NULL",
+  "s": "ALTER TABLE `activity_logs` ADD FOREIGN KEY (`userId`) REFERENCES `users` (`id`) ON DELETE SET NULL ON UPDATE CASCADE;"
+}

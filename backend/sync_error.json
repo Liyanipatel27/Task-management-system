@@ -1,0 +1,4 @@
+{
+  "message": "Too many keys specified; max 64 keys allowed",
+  "sql": "ALTER TABLE `users` CHANGE `email` `email` VARCHAR(255) NOT NULL UNIQUE;"
+}
